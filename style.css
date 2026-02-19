@@ -1,0 +1,29 @@
+body {
+height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #1eb7b7;
+}
+
+.time {
+    padding: 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background: rgb(184, 153, 153);
+    text-align: center;
+}
+
+.stop {
+    background-color: red;
+}
+
+.start {
+    background-color: green;
+}
+
+.link {
+    row-gap: 10px;
+    margin-top: 20px;
+}
